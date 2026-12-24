@@ -1,3 +1,5 @@
+import type { ReactNode } from 'react'
+import Link from 'next/link'
 import { FaDownload, FaGithub } from 'react-icons/fa6'
 import { site } from '@/data/site'
 import { focusAreas } from '@/data/skills'
@@ -6,6 +8,17 @@ import { ButtonLink } from './ui/ButtonLink'
 import { Card } from './ui/Card'
 import { Reveal } from './ui/Reveal'
 import { SectionTitle } from './ui/SectionTitle'
+
+function ProjectLink({ slug, children }: { slug: string; children: ReactNode }) {
+  return (
+    <Link
+      href={`/projects/${slug}`}
+      className="text-primary underline-offset-4 hover:underline"
+    >
+      {children}
+    </Link>
+  )
+}
 
 export default function About() {
   return (
@@ -19,13 +32,25 @@ export default function About() {
               <div className="space-y-6 leading-relaxed text-muted">
                 <p>
                   Sou {site.fullName},{' '}
-                  <span className="text-primary">Desenvolvedor Fullstack</span>{' '}
-                  com domínio em tecnologias como Java, PHP, Python, JavaScript,
-                  HTML e CSS.
+                  <span className="text-primary">Desenvolvedor Fullstack</span>.
+                  Desenvolvo sistemas completos, do banco de dados à interface,
+                  com Next.js, React, TypeScript e PostgreSQL, e também trabalho
+                  com PHP, Java e Python.
                 </p>
                 <p>
-                  Tenho interesse em construir sistemas úteis, com boa
-                  arquitetura, interfaces claras e código de fácil manutenção.
+                  Meus projetos partem de problemas reais: controlar o
+                  vencimento de exames ocupacionais, no{' '}
+                  <ProjectLink slug="asoflow">AsoFlow</ProjectLink>, receber
+                  pedidos de delivery, no{' '}
+                  <ProjectLink slug="rey-da-esfirra">Rey da Esfirra</ProjectLink>
+                  , e gerir obras, no{' '}
+                  <ProjectLink slug="obracontrol">ObraControl</ProjectLink>, em
+                  desenvolvimento.
+                </p>
+                <p>
+                  Dou atenção ao que sustenta um sistema: regras de negócio
+                  claras, segurança dos dados, testes automatizados e código de
+                  fácil manutenção.
                 </p>
               </div>
 
