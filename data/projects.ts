@@ -37,6 +37,8 @@ export const projects: Project[] = [
       '/asoflow-agenda.png',
       '/asoflow-funcionario.png',
     ],
+    githubUrl: 'https://github.com/Manoelneto777/asoflow',
+    liveUrl: 'https://asoflowsst.vercel.app',
   },
   {
     slug: 'rey-da-esfirra',
