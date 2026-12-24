@@ -1,9 +1,20 @@
 import type { TechName } from './technologies'
 
 export const skillGroups: { label: string; items: TechName[] }[] = [
-  { label: 'Front-end', items: ['HTML5', 'CSS3', 'JavaScript'] },
+  {
+    label: 'Front-end',
+    items: [
+      'HTML5',
+      'CSS3',
+      'JavaScript',
+      'TypeScript',
+      'React',
+      'Next.js',
+      'Tailwind CSS',
+    ],
+  },
   { label: 'Back-end', items: ['Java', 'PHP', 'Python'] },
-  { label: 'Banco de Dados', items: ['MySQL'] },
+  { label: 'Banco de Dados', items: ['MySQL', 'PostgreSQL', 'Supabase'] },
 ]
 
 export const focusAreas = [

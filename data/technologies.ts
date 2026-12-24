@@ -11,6 +11,7 @@ import {
 } from 'react-icons/fa6'
 import {
   SiNextdotjs,
+  SiPostgresql,
   SiSupabase,
   SiTailwindcss,
   SiTypescript,
@@ -29,6 +30,7 @@ export const technologies = {
   TypeScript: { icon: SiTypescript, color: 'text-blue-500' },
   'Tailwind CSS': { icon: SiTailwindcss, color: 'text-cyan-400' },
   Supabase: { icon: SiSupabase, color: 'text-green-400' },
+  PostgreSQL: { icon: SiPostgresql, color: 'text-sky-400' },
   MySQL: { icon: FaDatabase, color: 'text-blue-200' },
 } satisfies Record<string, { icon: IconType; color: string }>
 

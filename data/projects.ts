@@ -18,6 +18,27 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: 'asoflow',
+    title: 'AsoFlow',
+    description:
+      'Sistema para clínicas de medicina do trabalho controlarem os exames ocupacionais das empresas que atendem. Calcula vencimentos, avisa o RH por e-mail e organiza a agenda sem conflito de horário. Cada empresa vê só os próprios dados, com o isolamento garantido no banco por Row Level Security e coberto por testes automatizados.',
+    technologies: [
+      'Next.js',
+      'React',
+      'TypeScript',
+      'Tailwind CSS',
+      'Supabase',
+      'PostgreSQL',
+    ],
+    images: [
+      '/asoflow-entrada.png',
+      '/asoflow-painel.png',
+      '/asoflow-vencimentos.png',
+      '/asoflow-agenda.png',
+      '/asoflow-funcionario.png',
+    ],
+  },
+  {
     slug: 'rey-da-esfirra',
     title: 'Rey da Esfirra',
     description:
